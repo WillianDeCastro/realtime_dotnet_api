@@ -1,1 +1,1 @@
-# realtime_dotnet_api
+Repositorio para atualizacao de boas práticas com .net e signal r para aplicações realtime
